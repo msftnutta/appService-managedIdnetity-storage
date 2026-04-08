@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#0a0a1a"/>
+      <stop offset="100%" stop-color="#020210"/>
+    </radialGradient>
+    <linearGradient id="aurora1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00ffc8" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#7b2ff7" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#00c8ff" stop-opacity="0.4"/>
+    </linearGradient>
+    <linearGradient id="aurora2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff6bff" stop-opacity="0.5"/>
+      <stop offset="60%" stop-color="#00ffc8" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#7b2ff7" stop-opacity="0.7"/>
+    </linearGradient>
+    <filter id="blur1"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="blur2"><feGaussianBlur stdDeviation="30"/></filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+
+  <!-- Aurora streaks -->
+  <ellipse cx="300" cy="200" rx="500" ry="80" fill="url(#aurora1)" filter="url(#blur1)" opacity="0.9"/>
+  <ellipse cx="550" cy="280" rx="400" ry="60" fill="url(#aurora2)" filter="url(#blur2)" opacity="0.8"/>
+  <ellipse cx="200" cy="320" rx="450" ry="55" fill="url(#aurora1)" filter="url(#blur2)" opacity="0.6" transform="rotate(-10 200 320)"/>
+  <ellipse cx="650" cy="180" rx="300" ry="50" fill="#00ffc8" filter="url(#blur2)" opacity="0.3"/>
+
+  <!-- Stars -->
+  <g fill="white">
+    <circle cx="80" cy="60" r="1.2" opacity="0.9"/>
+    <circle cx="160" cy="30" r="0.8" opacity="0.7"/>
+    <circle cx="250" cy="80" r="1.4" opacity="0.8"/>
+    <circle cx="400" cy="20" r="1" opacity="0.9"/>
+    <circle cx="500" cy="55" r="0.6" opacity="0.6"/>
+    <circle cx="600" cy="35" r="1.2" opacity="0.85"/>
+    <circle cx="700" cy="70" r="0.9" opacity="0.7"/>
+    <circle cx="760" cy="25" r="1.1" opacity="0.9"/>
+    <circle cx="130" cy="130" r="0.7" opacity="0.5"/>
+    <circle cx="720" cy="140" r="0.8" opacity="0.6"/>
+    <circle cx="50" cy="180" r="1" opacity="0.7"/>
+    <circle cx="780" cy="200" r="0.6" opacity="0.5"/>
+  </g>
+
+  <!-- Ground reflection -->
+  <ellipse cx="400" cy="560" rx="700" ry="40" fill="#7b2ff7" filter="url(#blur2)" opacity="0.25"/>
+
+  <!-- Label -->
+  <text x="400" y="530" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="300" fill="white" opacity="0.6" letter-spacing="8">AURORA BOREALIS</text>
+</svg>

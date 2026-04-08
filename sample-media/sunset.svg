@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="sunbg" cx="50%" cy="40%" r="80%">
+      <stop offset="0%" stop-color="#fff3b0"/>
+      <stop offset="40%" stop-color="#ff9a3c"/>
+      <stop offset="100%" stop-color="#1a0533"/>
+    </radialGradient>
+    <linearGradient id="sea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff6b35" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#1a0533"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff7a0"/>
+      <stop offset="60%" stop-color="#ffcc00"/>
+      <stop offset="100%" stop-color="#ff6600" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="6" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="seaClip"><rect x="0" y="310" width="800" height="290"/></clipPath>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#sunbg)"/>
+
+  <!-- Sun -->
+  <circle cx="400" cy="280" r="70" fill="url(#sun)" filter="url(#glow)"/>
+  <circle cx="400" cy="280" r="55" fill="#ffffc0" opacity="0.9"/>
+
+  <!-- Horizon glow -->
+  <ellipse cx="400" cy="315" rx="600" ry="30" fill="#ff8c42" opacity="0.5"/>
+
+  <!-- Sea -->
+  <rect x="0" y="320" width="800" height="280" fill="url(#sea)"/>
+
+  <!-- Sun reflection on sea -->
+  <polygon points="360,320 440,320 430,600 370,600" fill="#ffcc00" opacity="0.25"/>
+  <polygon points="375,320 425,320 420,600 380,600" fill="#fff7a0" opacity="0.3"/>
+
+  <!-- Waves -->
+  <g fill="none" stroke="rgba(255,200,80,0.18)" stroke-width="1.5">
+    <path d="M0 360 Q100 350 200 360 Q300 370 400 360 Q500 350 600 360 Q700 370 800 360"/>
+    <path d="M0 400 Q120 390 240 400 Q360 410 480 400 Q600 390 800 400"/>
+    <path d="M0 440 Q80 432 200 440 Q320 448 440 440 Q560 432 680 440 Q760 448 800 440"/>
+    <path d="M0 480 Q150 473 300 480 Q450 487 600 480 Q700 473 800 480"/>
+  </g>
+
+  <!-- Silhouette – palm trees left -->
+  <g fill="#1a0533">
+    <rect x="90" y="310" width="10" height="130" rx="5"/>
+    <ellipse cx="95" cy="315" rx="55" ry="18" transform="rotate(-20 95 315)"/>
+    <ellipse cx="95" cy="308" rx="50" ry="16" transform="rotate(10 95 308)"/>
+    <ellipse cx="95" cy="305" rx="45" ry="14" transform="rotate(35 95 305)"/>
+  </g>
+  <!-- Palm right -->
+  <g fill="#1a0533">
+    <rect x="690" y="320" width="10" height="110" rx="5"/>
+    <ellipse cx="695" cy="325" rx="50" ry="16" transform="rotate(20 695 325)"/>
+    <ellipse cx="695" cy="318" rx="48" ry="15" transform="rotate(-8 695 318)"/>
+    <ellipse cx="695" cy="315" rx="42" ry="13" transform="rotate(-32 695 315)"/>
+  </g>
+
+  <text x="400" y="565" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="300" fill="rgba(255,220,100,0.7)" letter-spacing="10">GOLDEN SUNSET</text>
+</svg>

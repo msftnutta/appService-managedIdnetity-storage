@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="geoBg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#1a1040"/>
+      <stop offset="100%" stop-color="#060612"/>
+    </radialGradient>
+    <linearGradient id="hex1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="hex2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <filter id="hexGlow"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#geoBg)"/>
+
+  <!-- Hex grid -->
+  <g fill="none" stroke-width="1" filter="url(#hexGlow)">
+    <!-- Row 0 -->
+    <polygon points="100,60 130,43 160,60 160,94 130,111 100,94"  stroke="#6366f1" stroke-opacity="0.5"/>
+    <polygon points="160,60 190,43 220,60 220,94 190,111 160,94"  stroke="#6366f1" stroke-opacity="0.35"/>
+    <polygon points="220,60 250,43 280,60 280,94 250,111 220,94"  stroke="#06b6d4" stroke-opacity="0.5"/>
+    <polygon points="280,60 310,43 340,60 340,94 310,111 280,94"  stroke="#6366f1" stroke-opacity="0.3"/>
+    <polygon points="340,60 370,43 400,60 400,94 370,111 340,94"  stroke="#8b5cf6" stroke-opacity="0.55"/>
+    <polygon points="400,60 430,43 460,60 460,94 430,111 400,94"  stroke="#06b6d4" stroke-opacity="0.4"/>
+    <polygon points="460,60 490,43 520,60 520,94 490,111 460,94"  stroke="#6366f1" stroke-opacity="0.5"/>
+    <polygon points="520,60 550,43 580,60 580,94 550,111 520,94"  stroke="#8b5cf6" stroke-opacity="0.35"/>
+    <polygon points="580,60 610,43 640,60 640,94 610,111 580,94"  stroke="#06b6d4" stroke-opacity="0.5"/>
+    <polygon points="640,60 670,43 700,60 700,94 670,111 640,94"  stroke="#6366f1" stroke-opacity="0.4"/>
+
+    <!-- Row 1 (offset) -->
+    <polygon points="70,111 100,94 130,111 130,145 100,162 70,145"   stroke="#8b5cf6" stroke-opacity="0.4"/>
+    <polygon points="130,111 160,94 190,111 190,145 160,162 130,145" stroke="#ec4899" stroke-opacity="0.35"/>
+    <polygon points="190,111 220,94 250,111 250,145 220,162 190,145" stroke="#6366f1" stroke-opacity="0.6" fill="#6366f1" fill-opacity="0.05"/>
+    <polygon points="250,111 280,94 310,111 310,145 280,162 250,145" stroke="#06b6d4" stroke-opacity="0.45"/>
+    <polygon points="310,111 340,94 370,111 370,145 340,162 310,145" stroke="#6366f1" stroke-opacity="0.35"/>
+    <polygon points="370,111 400,94 430,111 430,145 400,162 370,145" stroke="#8b5cf6" stroke-opacity="0.6" fill="#8b5cf6" fill-opacity="0.07"/>
+    <polygon points="430,111 460,94 490,111 490,145 460,162 430,145" stroke="#ec4899" stroke-opacity="0.4"/>
+    <polygon points="490,111 520,94 550,111 550,145 520,162 490,145" stroke="#06b6d4" stroke-opacity="0.5"/>
+    <polygon points="550,111 580,94 610,111 610,145 580,162 550,145" stroke="#6366f1" stroke-opacity="0.4"/>
+    <polygon points="610,111 640,94 670,111 670,145 640,162 610,145" stroke="#8b5cf6" stroke-opacity="0.5"/>
+    <polygon points="670,111 700,94 730,111 730,145 700,162 670,145" stroke="#06b6d4" stroke-opacity="0.35"/>
+
+    <!-- Row 2 -->
+    <polygon points="100,162 130,145 160,162 160,196 130,213 100,196" stroke="#6366f1" stroke-opacity="0.5"/>
+    <polygon points="160,162 190,145 220,162 220,196 190,213 160,196" stroke="#06b6d4" stroke-opacity="0.6" fill="#06b6d4" fill-opacity="0.06"/>
+    <polygon points="220,162 250,145 280,162 280,196 250,213 220,196" stroke="#8b5cf6" stroke-opacity="0.4"/>
+    <polygon points="280,162 310,145 340,162 340,196 310,213 280,196" stroke="#6366f1" stroke-opacity="0.35"/>
+    <polygon points="340,162 370,145 400,162 400,196 370,213 340,196" stroke="#ec4899" stroke-opacity="0.55" fill="#ec4899" fill-opacity="0.05"/>
+    <polygon points="400,162 430,145 460,162 460,196 430,213 400,196" stroke="#6366f1" stroke-opacity="0.5"/>
+    <polygon points="460,162 490,145 520,162 520,196 490,213 460,196" stroke="#8b5cf6" stroke-opacity="0.45"/>
+    <polygon points="520,162 550,145 580,162 580,196 550,213 520,196" stroke="#06b6d4" stroke-opacity="0.5"/>
+    <polygon points="580,162 610,145 640,162 640,196 610,213 580,196" stroke="#6366f1" stroke-opacity="0.4"/>
+    <polygon points="640,162 670,145 700,162 700,196 670,213 640,196" stroke="#8b5cf6" stroke-opacity="0.5"/>
+
+    <!-- Rows 3-7 (continuation) -->
+    <polygon points="70,213 100,196 130,213 130,247 100,264 70,247"  stroke="#ec4899" stroke-opacity="0.4"/>
+    <polygon points="130,213 160,196 190,213 190,247 160,264 130,247" stroke="#06b6d4" stroke-opacity="0.35"/>
+    <polygon points="190,213 220,196 250,213 250,247 220,264 190,247" stroke="#6366f1" stroke-opacity="0.5"/>
+    <polygon points="250,213 280,196 310,213 310,247 280,264 250,247" stroke="#8b5cf6" stroke-opacity="0.6" fill="#8b5cf6" fill-opacity="0.08"/>
+    <polygon points="310,213 340,196 370,213 370,247 340,264 310,247" stroke="#6366f1" stroke-opacity="0.4"/>
+    <polygon points="370,213 400,196 430,213 430,247 400,264 370,247" stroke="#06b6d4" stroke-opacity="0.5"/>
+    <polygon points="430,213 460,196 490,213 490,247 460,264 430,247" stroke="#ec4899" stroke-opacity="0.4"/>
+    <polygon points="490,213 520,196 550,213 550,247 520,264 490,247" stroke="#6366f1" stroke-opacity="0.35"/>
+    <polygon points="550,213 580,196 610,213 610,247 580,264 550,247" stroke="#8b5cf6" stroke-opacity="0.5"/>
+    <polygon points="610,213 640,196 670,213 670,247 640,264 610,247" stroke="#06b6d4" stroke-opacity="0.45"/>
+    <polygon points="670,213 700,196 730,213 730,247 700,264 670,247" stroke="#6366f1" stroke-opacity="0.4"/>
+
+    <polygon points="100,264 130,247 160,264 160,298 130,315 100,298" stroke="#6366f1" stroke-opacity="0.4" fill="#6366f1" fill-opacity="0.06"/>
+    <polygon points="160,264 190,247 220,264 220,298 190,315 160,298" stroke="#8b5cf6" stroke-opacity="0.5"/>
+    <polygon points="220,264 250,247 280,264 280,298 250,315 220,298" stroke="#ec4899" stroke-opacity="0.35"/>
+    <polygon points="280,264 310,247 340,264 340,298 310,315 280,298" stroke="#06b6d4" stroke-opacity="0.5"/>
+    <polygon points="340,264 370,247 400,264 400,298 370,315 340,298" stroke="#6366f1" stroke-opacity="0.55"/>
+    <polygon points="400,264 430,247 460,264 460,298 430,315 400,298" stroke="#8b5cf6" stroke-opacity="0.6" fill="#8b5cf6" fill-opacity="0.07"/>
+    <polygon points="460,264 490,247 520,264 520,298 490,315 460,298" stroke="#06b6d4" stroke-opacity="0.4"/>
+    <polygon points="520,264 550,247 580,264 580,298 550,315 520,298" stroke="#6366f1" stroke-opacity="0.5"/>
+    <polygon points="580,264 610,247 640,264 640,298 610,315 580,298" stroke="#ec4899" stroke-opacity="0.45"/>
+    <polygon points="640,264 670,247 700,264 700,298 670,315 640,298" stroke="#6366f1" stroke-opacity="0.35"/>
+
+    <!-- Central highlight hex -->
+    <polygon points="370,264 400,247 430,264 430,298 400,315 370,298" stroke="url(#hex1)" stroke-width="2.5" stroke-opacity="0.9" fill="url(#hex1)" fill-opacity="0.15"/>
+    <polygon points="310,315 340,298 370,315 370,349 340,366 310,349" stroke="url(#hex2)" stroke-width="2" stroke-opacity="0.8"/>
+    <polygon points="430,315 460,298 490,315 490,349 460,366 430,349" stroke="url(#hex2)" stroke-width="2" stroke-opacity="0.8"/>
+  </g>
+
+  <!-- Central glowing orb -->
+  <circle cx="400" cy="280" r="80" fill="#6366f1" opacity="0.05" filter="url(#hexGlow)"/>
+  <circle cx="400" cy="280" r="20" fill="url(#hex1)" opacity="0.5"/>
+  <circle cx="400" cy="280" r="8" fill="white" opacity="0.7"/>
+
+  <text x="400" y="560" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="300" fill="rgba(99,102,241,0.7)" letter-spacing="8">HEXAGON GRID</text>
+</svg>

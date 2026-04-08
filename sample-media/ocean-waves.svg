@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="oceanBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#001a3a"/>
+      <stop offset="55%" stop-color="#00308a"/>
+      <stop offset="100%" stop-color="#001050"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00aaff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0044cc" stop-opacity="0.7"/>
+    </linearGradient>
+    <radialGradient id="foam" cx="50%" cy="0%" r="100%">
+      <stop offset="0%" stop-color="white" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="waveGlow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="moonGlow"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#oceanBg)"/>
+
+  <!-- Stars -->
+  <g fill="white" opacity="0.7">
+    <circle cx="50" cy="30" r="1"/><circle cx="130" cy="55" r="0.8"/><circle cx="210" cy="20" r="1.2"/>
+    <circle cx="290" cy="45" r="0.9"/><circle cx="380" cy="15" r="1.3"/><circle cx="460" cy="60" r="0.7"/>
+    <circle cx="540" cy="25" r="1.1"/><circle cx="620" cy="50" r="0.8"/><circle cx="700" cy="30" r="1"/>
+    <circle cx="770" cy="65" r="0.9"/><circle cx="100" cy="100" r="0.6"/><circle cx="350" cy="90" r="0.8"/>
+    <circle cx="550" cy="85" r="0.7"/><circle cx="750" cy="110" r="1"/>
+  </g>
+
+  <!-- Moon glow -->
+  <circle cx="120" cy="110" r="50" fill="#c8e8ff" opacity="0.08" filter="url(#moonGlow)"/>
+  <circle cx="120" cy="110" r="32" fill="#eef8ff" opacity="0.2"/>
+  <circle cx="120" cy="110" r="25" fill="#f0f8ff" opacity="0.8"/>
+
+  <!-- Moon path on water -->
+  <polygon points="80,320 160,320 200,600 40,600" fill="white" opacity="0.06"/>
+  <polygon points="100,320 140,320 165,600 75,600" fill="white" opacity="0.1"/>
+  <polygon points="110,320 130,320 145,600 95,600" fill="white" opacity="0.15"/>
+
+  <!-- Wave layers (back to front) -->
+  <!-- Wave 4 (deepest) -->
+  <path d="M-10 370 Q100 345 200 365 Q300 385 400 365 Q500 345 600 365 Q700 385 810 365 L810 600 L-10 600 Z"
+        fill="#003399" opacity="0.6"/>
+  <!-- Wave 3 -->
+  <path d="M-10 400 Q80 375 190 398 Q310 420 420 395 Q530 370 640 395 Q740 418 810 398 L810 600 L-10 600 Z"
+        fill="#0044bb" opacity="0.7"/>
+  <!-- Wave 2 crest -->
+  <path d="M-10 440 Q60 415 160 438 Q280 462 400 432 Q520 402 640 428 Q730 450 810 430 L810 600 L-10 600 Z"
+        fill="url(#wave1)" opacity="0.8" filter="url(#waveGlow)"/>
+  <!-- Wave 2 foam -->
+  <path d="M-10 440 Q60 415 160 438 Q280 462 400 432 Q520 402 640 428 Q730 450 810 430"
+        fill="none" stroke="rgba(200,240,255,0.7)" stroke-width="2.5"/>
+  <!-- Wave 1 (front) -->
+  <path d="M-10 490 Q70 468 180 488 Q300 510 430 482 Q560 452 680 478 Q750 494 810 475 L810 600 L-10 600 Z"
+        fill="#005acc" opacity="0.9" filter="url(#waveGlow)"/>
+  <!-- Wave 1 foam -->
+  <path d="M-10 490 Q70 468 180 488 Q300 510 430 482 Q560 452 680 478 Q750 494 810 475"
+        fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="3"/>
+
+  <!-- Foreground deep water -->
+  <rect x="0" y="530" width="800" height="70" fill="#002266" opacity="0.95"/>
+
+  <!-- Foam dots -->
+  <g fill="white" opacity="0.5">
+    <circle cx="150" cy="489" r="3"/><circle cx="230" cy="483" r="2"/><circle cx="310" cy="507" r="3.5"/>
+    <circle cx="430" cy="481" r="2.5"/><circle cx="530" cy="455" r="2"/><circle cx="610" cy="476" r="3"/>
+    <circle cx="700" cy="490" r="2.5"/>
+  </g>
+
+  <text x="400" y="570" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="300" fill="rgba(160,220,255,0.65)" letter-spacing="8">OCEAN WAVES</text>
+</svg>

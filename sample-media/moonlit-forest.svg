@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="forestSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0a1628"/>
+      <stop offset="50%" stop-color="#1a3a5c"/>
+      <stop offset="100%" stop-color="#0d4a2e"/>
+    </linearGradient>
+    <radialGradient id="moonLight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f0f8ff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#f0f8ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="treeGlow"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="moonSoft"><feGaussianBlur stdDeviation="10"/></filter>
+    <linearGradient id="treeTrunk" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a3320"/>
+      <stop offset="100%" stop-color="#0a1a10"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#forestSky)"/>
+
+  <!-- Stars -->
+  <g fill="white">
+    <circle cx="50" cy="25" r="0.9" opacity="0.8"/><circle cx="110" cy="45" r="0.7" opacity="0.6"/>
+    <circle cx="180" cy="20" r="1.1" opacity="0.9"/><circle cx="260" cy="50" r="0.8" opacity="0.7"/>
+    <circle cx="350" cy="15" r="1" opacity="0.85"/><circle cx="440" cy="40" r="0.7" opacity="0.6"/>
+    <circle cx="530" cy="22" r="1.2" opacity="0.8"/><circle cx="610" cy="48" r="0.9" opacity="0.7"/>
+    <circle cx="700" cy="18" r="1" opacity="0.9"/><circle cx="770" cy="55" r="0.8" opacity="0.6"/>
+    <circle cx="85" cy="90" r="0.6" opacity="0.5"/><circle cx="315" cy="80" r="0.8" opacity="0.65"/>
+    <circle cx="480" cy="70" r="0.7" opacity="0.55"/><circle cx="650" cy="85" r="0.9" opacity="0.7"/>
+    <circle cx="750" cy="100" r="0.6" opacity="0.5"/>
+  </g>
+
+  <!-- Moon -->
+  <circle cx="420" cy="100" r="55" fill="#c8d8ff" opacity="0.1" filter="url(#moonSoft)"/>
+  <circle cx="420" cy="100" r="35" fill="#eef4ff" opacity="0.22"/>
+  <circle cx="420" cy="100" r="28" fill="#f5f8ff" opacity="0.85"/>
+  <!-- Moon craters -->
+  <circle cx="410" cy="94" r="5" fill="#e0eaff" opacity="0.6"/>
+  <circle cx="425" cy="108" r="3" fill="#e0eaff" opacity="0.5"/>
+  <circle cx="432" cy="90" r="4" fill="#e0eaff" opacity="0.55"/>
+
+  <!-- Moon glow path on water -->
+  <ellipse cx="420" cy="450" rx="550" ry="30" fill="#e0eeff" opacity="0.05" filter="url(#moonSoft)"/>
+  <polygon points="395,330 445,330 470,600 370,600" fill="white" opacity="0.04"/>
+  <polygon points="408,330 432,330 445,600 395,600" fill="white" opacity="0.06"/>
+
+  <!-- Mist layer -->
+  <ellipse cx="400" cy="340" rx="500" ry="25" fill="#4aafaf" opacity="0.07" filter="url(#moonSoft)"/>
+
+  <!-- Water -->
+  <rect x="0" y="400" width="800" height="200" fill="#05150f" opacity="0.95"/>
+  <path d="M0 415 Q100 408 200 415 Q300 422 400 414 Q500 406 600 414 Q700 422 800 415"
+        fill="none" stroke="rgba(100,200,180,0.15)" stroke-width="1.5"/>
+  <path d="M0 440 Q120 432 240 440 Q360 448 480 438 Q600 428 800 440"
+        fill="none" stroke="rgba(100,200,180,0.1)" stroke-width="1"/>
+
+  <!-- Forest silhouette - trees far -->
+  <g fill="#081408">
+    <!-- Far center pine group -->
+    <polygon points="360,340 380,200 400,340"/><polygon points="380,340 400,190 420,340"/>
+    <polygon points="400,340 420,200 440,340"/><polygon points="350,340 368,210 386,340"/>
+    <polygon points="414,340 432,208 450,340"/>
+    <!-- Far left trees -->
+    <polygon points="100,340 118,220 136,340"/><polygon points="130,340 148,215 166,340"/>
+    <polygon points="155,340 175,205 195,340"/><polygon points="60,340 76,235 92,340"/>
+    <!-- Far right trees -->
+    <polygon points="610,340 630,218 650,340"/><polygon points="640,340 658,210 676,340"/>
+    <polygon points="670,340 690,225 710,340"/><polygon points="700,340 720,215 740,340"/>
+    <polygon points="730,340 750,228 770,340"/>
+  </g>
+
+  <!-- Foreground trees -->
+  <g fill="#040d04">
+    <!-- Left foreground -->
+    <polygon points="0,600 25,310 50,600"/>
+    <rect x="22" y="510" width="6" height="90"/>
+    <polygon points="40,600 70,280 100,600"/>
+    <rect x="67" y="530" width="7" height="70"/>
+    <polygon points="130,600 160,260 190,600"/>
+    <rect x="157" y="520" width="7" height="80"/>
+
+    <!-- Right foreground -->
+    <polygon points="600,600 630,290 660,600"/>
+    <rect x="627" y="525" width="7" height="75"/>
+    <polygon points="660,600 690,275 720,600"/>
+    <rect x="687" y="510" width="7" height="90"/>
+    <polygon points="730,600 760,285 790,600"/>
+    <rect x="757" y="510" width="8" height="90"/>
+    <polygon points="760,600 800,300 800,600"/>
+  </g>
+
+  <!-- Glowing fireflies -->
+  <g filter="url(#treeGlow)">
+    <circle cx="250" cy="370" r="2.5" fill="#aaff44" opacity="0.8"/>
+    <circle cx="310" cy="355" r="2" fill="#aaff44" opacity="0.7"/>
+    <circle cx="480" cy="362" r="2.5" fill="#aaff44" opacity="0.75"/>
+    <circle cx="540" cy="350" r="2" fill="#88ff22" opacity="0.65"/>
+    <circle cx="200" cy="385" r="1.8" fill="#ccff66" opacity="0.6"/>
+    <circle cx="590" cy="380" r="1.8" fill="#aaff44" opacity="0.7"/>
+  </g>
+
+  <text x="400" y="566" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="300" fill="rgba(180,240,200,0.55)" letter-spacing="8">MOONLIT FOREST</text>
+</svg>
